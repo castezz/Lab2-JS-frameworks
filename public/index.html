@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Meta information for correct character encoding and responsive design -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Page title shown in browser tab -->
+    <title>Lab2-JS-Frameworks</title>
+
+    <!-- Linking external stylesheet -->
+    <link rel="stylesheet" href="CSS/style.css" />
+
+    <!-- Favicon for the page -->
+    <link rel="shortcut icon" href="img/cards.png" type="image/png" />
+  </head>
+
+  <body>
+    <main>
+      <!-- ================= HERO SECTION ================= -->
+      <section class="hero">
+        <div class="hero-background"></div>
+        <h1 class="hero-title">SHOW THE DECK</h1>
+        <p class="hero-subtitle">Click Anywhere to Start!</p>
+      </section>
+
+      <!-- ================= CARDS SECTION ================= -->
+      <!-- Each card represents one interactive feature -->
+      <section class="cards">
+        <!-- CARD 1 -->
+        <article class="card" id="card-1">
+          <div class="front-card">
+            <span class="circle"></span>
+            <span class="card-number">1</span>
+          </div>
+          <div class="back-card">
+            <h1>Simple User Registration</h1>
+            <p class="functions-desc">
+              Register your name, city, and hobby quickly and see a confirmation
+              of your details.
+            </p>
+          </div>
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="card" id="card-2">
+          <div class="front-card">
+            <span class="circle"></span>
+            <span class="card-number">2</span>
+          </div>
+          <div class="back-card">
+            <h1>Dog Age Calculator</h1>
+            <p class="functions-desc">
+              Find out how old your dog is in human years with a simple input.
+            </p>
+          </div>
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="card" id="card-3">
+          <div class="front-card">
+            <span class="circle"></span>
+            <span class="card-number">3</span>
+          </div>
+          <div class="back-card">
+            <h1>Square Root Calculator</h1>
+            <p class="functions-desc">
+              Calculate the square root of any number quickly and see the result
+              rounded to 2 decimals.
+            </p>
+          </div>
+        </article>
+
+        <!-- CARD 4 -->
+        <article class="card" id="card-4">
+          <div class="front-card">
+            <span class="circle"></span>
+            <span class="card-number">4</span>
+          </div>
+          <div class="back-card">
+            <h1>ETF Investment Simulator</h1>
+            <p class="functions-desc">
+              Simulate the growth of your investment in popular ETFs and see
+              estimated returns.
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- External JavaScript file (handles card animations & logic) -->
+    <script src="JS/stylesScript.js" defer></script>
+  </body>
+
+  <!-- ================= OVERLAYS SECTION ================= -->
+  <!-- Overlays appear when a card is clicked and show the full interactive form -->
+
+  <!-- OVERLAY FOR CARD 1: User Registration -->
+  <div id="overlay-card-1" class="overlay">
+    <div class="overlay-content">
+      <button class="close-btn">&times;</button>
+      <h1 class="overlay-title">Simple User Registration</h1>
+      <p class="overlay-subtitle">
+        Register your name, city, and hobby quickly and see a confirmation of
+        your details.
+      </p>
+
+      <!-- Form for user registration -->
+      <form class="user-form">
+        <label>
+          Name:
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          City:
+          <input type="text" name="city" required />
+        </label>
+        <label>
+          Hobby:
+          <input type="text" name="hobby" required />
+        </label>
+        <button type="submit">Register</button>
+      </form>
+
+      <!-- Backend/JS result will be shown here -->
+      <div class="result-box"></div>
+    </div>
+  </div>
+
+  <!-- OVERLAY FOR CARD 2: Dog Age Calculator -->
+  <div id="overlay-card-2" class="overlay">
+    <div class="overlay-content">
+      <button class="close-btn">&times;</button>
+      <h1 class="overlay-title">Dog Age Calculator</h1>
+      <p class="overlay-subtitle">
+        Enter your dog's age to see the equivalent in human years.
+      </p>
+
+      <!-- Form for dog age calculation -->
+      <form class="dog-form">
+        <label>
+          Dog Age:
+          <input type="number" name="dogYears" min="0" required />
+        </label>
+        <button type="submit">Calculate</button>
+      </form>
+
+      <div class="result-box"></div>
+    </div>
+  </div>
+
+  <!-- OVERLAY FOR CARD 3: Square Root Calculator -->
+  <div id="overlay-card-3" class="overlay">
+    <div class="overlay-content">
+      <button class="close-btn">&times;</button>
+      <h1 class="overlay-title">Square Root Calculator</h1>
+      <p class="overlay-subtitle">
+        Enter a positive number to calculate its square root.
+      </p>
+
+      <!-- Form for square root calculation -->
+      <form class="square-form">
+        <label>
+          Number:
+          <input type="number" name="number" min="0" step="any" required />
+        </label>
+        <button type="submit">Calculate</button>
+      </form>
+
+      <div class="result-box"></div>
+    </div>
+  </div>
+
+  <!-- OVERLAY FOR CARD 4: ETF Investment Simulator -->
+  <div id="overlay-card-4" class="overlay">
+    <div class="overlay-content">
+      <button class="close-btn">&times;</button>
+      <h1 class="overlay-title">ETF Investment Simulator</h1>
+      <p class="overlay-subtitle">
+        Enter your investment amount and number of months to see potential
+        returns.
+      </p>
+
+      <!-- Form for ETF simulation -->
+      <form class="etf-form">
+        <label>
+          Investment Amount (CAD):
+          <input type="number" name="money" min="1" step="any" required />
+        </label>
+        <label
+          ><br />
+          Months:
+          <input type="number" name="months" min="1" required />
+        </label>
+        <button type="submit">Simulate</button>
+      </form>
+
+      <div class="result-box"></div>
+    </div>
+  </div>
+</html>
